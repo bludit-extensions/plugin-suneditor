@@ -13,12 +13,15 @@ in `bl-plugins/suneditor/`.
 
 ## Releasing
 
+The version follows the bundled SunEditor, `3.2.6`. A change to the plugin alone
+without a new SunEditor adds a suffix: `3.2.6-1`, `3.2.6-2`.
+
 Bump `version` in `metadata.json`, then push a tag with the same version. The
 release workflow builds `suneditor.zip` and attaches it:
 
 ```bash
-git tag v3.2.6
-git push origin v3.2.6
+git tag v3.2.6-1
+git push origin v3.2.6-1
 ```
 
 Then open a pull request in [bludit/plugins](https://github.com/bludit/plugins)
